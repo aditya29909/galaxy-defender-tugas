@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Galaxy Defender",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/naila-unity/project-galaxy-defender/out/build/galaxy_defender.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/naila-unity/project-galaxy-defender/out/build",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/msys64/ucrt64/bin/gdb.exe"
+        }
+    ]
+}
